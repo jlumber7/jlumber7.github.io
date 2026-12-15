@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:36:20+00:00",
+  "generated_at": "2026-12-15T01:46:31+00:00",
   "time_range": "short_term",
   "period_label": "last 4 weeks",
   "top_artist": {
@@ -9,11 +9,11 @@
     "genres": []
   },
   "top_album": {
-    "name": "Second Helping (Expanded Edition)",
-    "artist": "Lynyrd Skynyrd",
-    "image": "https://i.scdn.co/image/ab67616d00001e0217e1907923e91181f38290ac",
-    "url": "https://open.spotify.com/album/54V1ljNtyzAm053oJqi0SH",
-    "track_count": 3
+    "name": "Use Your Illusion II",
+    "artist": "Guns N' Roses",
+    "image": "https://i.scdn.co/image/ab67616d00001e0292d21aef6c0d288cc4c05973",
+    "url": "https://open.spotify.com/album/00eiw4KOJZ7eC3NBEpmH4C",
+    "track_count": 4
   },
   "top_track": {
     "name": "House Of The Rising Sun",
